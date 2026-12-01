@@ -167,7 +167,7 @@ def build_bagua_tu(R_taiji=1.35, R_outer=2.45, H=0.25):
         (135.0, [0, 1, 1]),  # Xun (Wind)
     ]
 
-    bar_len = 0.88
+    bar_len = 0.96
     bar_thick = 0.09
     bar_gap = 0.07
     gap_split = 0.11
@@ -206,4 +206,5 @@ plotter.add_mesh(outer_rim, color="#e7e29d", metallic=0.6, roughness=0.3, smooth
 plotter.add_mesh(bars_mesh, color="#f5f5f5", smooth_shading=True)
 
 plotter.view_isometric()
+plotter.title = "Taijitu and Bagua 3D Model"
 plotter.show()

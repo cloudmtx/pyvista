@@ -124,4 +124,5 @@ plotter.add_mesh(
 )
 
 plotter.view_isometric()
+plotter.title = "Taijitu Model"
 plotter.show()
